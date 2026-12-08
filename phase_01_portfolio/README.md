@@ -1,3 +1,9 @@
+# My Portfolio
+
+Live Website: [View My Portfolio](https://charansaiyalla.github.io/Full_Stack_Journey_projects/phase_01_portfolio/)
+
+---
+
 # Personal Portfolio Website — Phase 1 Project
 
 A clean, responsive personal portfolio website for **Yalla Charan Sai**, built as a Phase 1 Full Stack Development practical project using only **HTML5**, **CSS3**, and **Vanilla JavaScript**.

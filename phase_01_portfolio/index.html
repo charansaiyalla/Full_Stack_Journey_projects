@@ -8,88 +8,65 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-container">
+  <header>
+    <div class="container nav-bar">
       <a href="#home" class="logo">Yalla Charan Sai</a>
-
-      <button
-        type="button"
-        class="menu-toggle"
-        id="menu-toggle"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        aria-controls="nav-menu"
-      >
-        <span class="menu-bar"></span>
-        <span class="menu-bar"></span>
-        <span class="menu-bar"></span>
-      </button>
-
-      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
-        <ul class="nav-list">
-          <li><a href="#home" class="nav-link">Home</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#education" class="nav-link">Education</a></li>
-          <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
-          <li><a href="#achievements" class="nav-link">Achievements</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
+      <button type="button" id="menu-toggle" class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <nav id="nav-menu" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
     <section id="home" class="hero">
-      <div class="container hero-content">
-        <p class="hero-greeting">Hello, I'm</p>
-        <h1 class="hero-title">Yalla Charan Sai</h1>
-        <p class="hero-subtitle">Software Engineer | Backend Developer | AI/ML Enthusiast</p>
-        <p class="hero-description">
+      <div class="container stack">
+        <p class="greeting">Hello, I'm</p>
+        <h1>Yalla Charan Sai</h1>
+        <p class="muted"><strong>Software Engineer | Backend Developer | AI/ML Enthusiast</strong></p>
+        <p class="muted">
           Computer Science Engineering student passionate about backend development,
           full stack web applications, and solving algorithmic problems. I enjoy building
           practical, reliable software and learning how scalable systems work.
         </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View My Projects</a>
+        <div class="row">
+          <a href="#projects" class="btn">View My Projects</a>
           <a href="#contact" class="btn btn-outline">Contact Me</a>
         </div>
       </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="section section-alt">
+    <section id="about" class="alt">
       <div class="container">
         <h2 class="section-title">About Me</h2>
-        <div class="about-grid">
-          <div class="about-image-wrap">
-            <img
-              src="images/avatar.svg"
-              alt="Profile illustration for Yalla Charan Sai"
-              class="about-image"
-              width="240"
-              height="240"
-            >
-          </div>
-          <div class="about-text">
-            <p>
+        <div class="grid-2 about-layout">
+          <img src="images/profile.jpg" alt="Photo of Yalla Charan Sai" class="about-img" width="400" height="400">
+          <div class="stack">
+            <p class="muted">
               I am a Computer Science and Engineering undergraduate (2024–2028) at
               Geethanjali College of Engineering and Technology with a strong interest
               in backend engineering and full stack software development.
             </p>
-            <p>
+            <p class="muted">
               Through internships and team projects, I have gained hands-on experience
               building REST APIs, designing relational database schemas, and working on
               data preprocessing and AI/ML workflows.
             </p>
-            <p>
+            <p class="muted">
               I also actively practice problem-solving and have solved 400+ Data
               Structures and Algorithms problems across coding platforms, while
               continuing to strengthen my core software engineering fundamentals.
             </p>
-            <ul class="interest-list">
+            <ul class="row tags interests">
               <li>Software Development</li>
               <li>Backend Engineering</li>
               <li>Full Stack Development</li>
@@ -102,244 +79,189 @@
       </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education" class="section">
-      <div class="container">
+    <section id="education">
+      <div class="container stack">
         <h2 class="section-title">Education</h2>
 
-        <article class="card education-primary">
-          <div class="card-header">
+        <article class="card accent">
+          <div class="card-top">
             <div>
-              <h3 class="card-title">Bachelor of Technology (B.Tech) — Computer Science and Engineering</h3>
-              <p class="card-subtitle">Geethanjali College of Engineering and Technology</p>
+              <h3>Bachelor of Technology (B.Tech) — Computer Science and Engineering</h3>
+              <p class="muted">Geethanjali College of Engineering and Technology</p>
             </div>
             <span class="badge">2024 – 2028</span>
           </div>
-          <p class="education-score"><strong>CGPA:</strong> 7.63</p>
-          <p class="card-text">
+          <p><strong>CGPA:</strong> 7.63</p>
+          <p class="muted">
             Focusing on core computer science subjects including data structures,
             algorithms, database management systems, web development, and artificial intelligence.
           </p>
         </article>
 
-        <div class="education-secondary-grid">
+        <div class="grid-2">
           <article class="card">
-            <div class="card-header">
-              <h3 class="card-title">Intermediate — MPC</h3>
+            <div class="card-top">
+              <h3>Intermediate — MPC</h3>
               <span class="badge">2022 – 2024</span>
             </div>
-            <p class="card-subtitle">Career Point Junior College</p>
-            <p class="education-score"><strong>Score:</strong> 86.9%</p>
+            <p class="muted">Career Point Junior College</p>
+            <p><strong>Score:</strong> 86.9%</p>
           </article>
 
           <article class="card">
-            <div class="card-header">
-              <h3 class="card-title">Secondary School Certificate (SSC)</h3>
+            <div class="card-top">
+              <h3>Secondary School Certificate (SSC)</h3>
+              <span class="badge">2022</span>
             </div>
-            <p class="card-subtitle">Bhashyam High School</p>
-            <p class="education-score"><strong>GPA:</strong> 9.8</p>
+            <p class="muted">Bhashyam High School</p>
+            <p><strong>GPA:</strong> 9.8</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Technical Skills Section -->
-    <section id="skills" class="section section-alt">
+    <section id="skills" class="alt">
       <div class="container">
         <h2 class="section-title">Technical Skills</h2>
-        <div class="skills-grid">
+        <div class="grid-2">
           <article class="card">
-            <h3 class="card-title">Programming Languages</h3>
-            <ul class="tag-list">
-              <li class="tag">C</li>
-              <li class="tag">C++</li>
-              <li class="tag">Java</li>
-              <li class="tag">Python</li>
-              <li class="tag">JavaScript</li>
+            <h3>Programming Languages</h3>
+            <ul class="row tags">
+              <li>C</li>
+              <li>C++</li>
+              <li>Java</li>
+              <li>Python</li>
+              <li>JavaScript</li>
             </ul>
           </article>
 
           <article class="card">
-            <h3 class="card-title">Frontend Development</h3>
-            <ul class="tag-list">
-              <li class="tag">HTML</li>
-              <li class="tag">CSS</li>
-              <li class="tag">JavaScript</li>
-              <li class="tag">React</li>
-              <li class="tag">Angular</li>
+            <h3>Frontend Development</h3>
+            <ul class="row tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Angular</li>
             </ul>
           </article>
 
           <article class="card">
-            <h3 class="card-title">Backend Development</h3>
-            <ul class="tag-list">
-              <li class="tag">Java</li>
-              <li class="tag">Spring Boot</li>
-              <li class="tag">Node.js</li>
-              <li class="tag">Express.js</li>
+            <h3>Backend Development</h3>
+            <ul class="row tags">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
             </ul>
           </article>
 
           <article class="card">
-            <h3 class="card-title">Database and Tools</h3>
-            <ul class="tag-list">
-              <li class="tag">PostgreSQL</li>
-              <li class="tag">Git</li>
-              <li class="tag">GitHub</li>
-              <li class="tag">Docker</li>
-              <li class="tag">AWS</li>
-              <li class="tag">VS Code</li>
-              <li class="tag">Postman</li>
+            <h3>Database and Tools</h3>
+            <ul class="row tags">
+              <li>PostgreSQL</li>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Docker</li>
+              <li>AWS</li>
+              <li>VS Code</li>
+              <li>Postman</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section">
+    <section id="projects">
       <div class="container">
         <h2 class="section-title">Projects</h2>
-        <div class="projects-grid">
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-category">Full Stack Project</span>
-              <h3 class="card-title">Dheerah Prahari</h3>
-              <p class="card-text">
-                An Anti-Drug Awareness and Wellness Management Platform developed for a real-world organization.
-              </p>
-            </div>
-
-            <div class="project-details">
-              <p class="project-subheading">Key Features</p>
-              <ul class="feature-list">
-                <li>REST API development</li>
-                <li>Authentication</li>
-                <li>Role-based access control</li>
-                <li>Database management</li>
-                <li>Mobile application and web dashboard</li>
-              </ul>
-
-              <p class="project-subheading">Technologies</p>
-              <ul class="tag-list">
-                <li class="tag">React Native</li>
-                <li class="tag">React</li>
-                <li class="tag">Node.js</li>
-                <li class="tag">Express.js</li>
-                <li class="tag">TypeScript</li>
-                <li class="tag">PostgreSQL</li>
-                <li class="tag">Prisma</li>
-                <li class="tag">Supabase</li>
-                <li class="tag">JWT</li>
-              </ul>
-            </div>
-
-            <div class="project-footer">
-              <a href="#contact" class="project-link placeholder-link" aria-label="Placeholder for Dheerah Prahari GitHub repository link">
-                GitHub Link (Placeholder — Add URL)
-              </a>
-            </div>
+        <div class="grid-2">
+          <article class="card stack">
+            <span class="badge">Full Stack Project</span>
+            <h3>Dheerah Prahari</h3>
+            <p class="muted">An Anti-Drug Awareness and Wellness Management Platform developed for a real-world organization.</p>
+            <h4>Key Features</h4>
+            <ul class="bullets">
+              <li>REST API development</li>
+              <li>Authentication</li>
+              <li>Role-based access control</li>
+              <li>Database management</li>
+              <li>Mobile application and web dashboard</li>
+            </ul>
+            <h4>Technologies</h4>
+            <ul class="row tags">
+              <li>React Native</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>TypeScript</li>
+              <li>PostgreSQL</li>
+              <li>Prisma</li>
+              <li>Supabase</li>
+              <li>JWT</li>
+            </ul>
           </article>
 
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-category">C++ Project</span>
-              <h3 class="card-title">Mini Redis</h3>
-              <p class="card-text">
-                A Redis-like in-memory database engine built from scratch using C++.
-              </p>
-            </div>
-
-            <div class="project-details">
-              <p class="project-subheading">Key Features</p>
-              <ul class="feature-list">
-                <li>Command parsing</li>
-                <li>TTL (Time-to-Live)</li>
-                <li>LRU eviction</li>
-                <li>Persistent storage</li>
-                <li>Efficient data structures</li>
-              </ul>
-
-              <p class="project-subheading">Technologies</p>
-              <ul class="tag-list">
-                <li class="tag">C++</li>
-              </ul>
-            </div>
-
-            <div class="project-footer">
-              <a href="#contact" class="project-link placeholder-link" aria-label="Placeholder for Mini Redis GitHub repository link">
-                GitHub Link (Placeholder — Add URL)
-              </a>
-            </div>
+          <article class="card stack">
+            <span class="badge">C++ Project</span>
+            <h3>Mini Redis</h3>
+            <p class="muted">A Redis-like in-memory database engine built from scratch using C++.</p>
+            <h4>Key Features</h4>
+            <ul class="bullets">
+              <li>Command parsing</li>
+              <li>TTL (Time-to-Live)</li>
+              <li>LRU eviction</li>
+              <li>Persistent storage</li>
+              <li>Efficient data structures</li>
+            </ul>
+            <h4>Technologies</h4>
+            <ul class="row tags">
+              <li>C++</li>
+            </ul>
           </article>
 
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-category">AI-Powered Project</span>
-              <h3 class="card-title">CodeRefine</h3>
-              <p class="card-text">
-                An AI-powered code review and optimization platform.
-              </p>
-            </div>
-
-            <div class="project-details">
-              <p class="project-subheading">Key Features</p>
-              <ul class="feature-list">
-                <li>Code submission</li>
-                <li>AI-generated code reviews</li>
-                <li>Optimization suggestions</li>
-                <li>Responsive frontend</li>
-              </ul>
-
-              <p class="project-subheading">Technologies</p>
-              <ul class="tag-list">
-                <li class="tag">React</li>
-                <li class="tag">Flask</li>
-                <li class="tag">Python</li>
-                <li class="tag">Gemini API</li>
-              </ul>
-            </div>
-
-            <div class="project-footer">
-              <a href="#contact" class="project-link placeholder-link" aria-label="Placeholder for CodeRefine GitHub repository link">
-                GitHub Link (Placeholder — Add URL)
-              </a>
-            </div>
+          <article class="card stack">
+            <span class="badge">AI-Powered Project</span>
+            <h3>CodeRefine</h3>
+            <p class="muted">An AI-powered code review and optimization platform.</p>
+            <h4>Key Features</h4>
+            <ul class="bullets">
+              <li>Code submission</li>
+              <li>AI-generated code reviews</li>
+              <li>Optimization suggestions</li>
+              <li>Responsive frontend</li>
+            </ul>
+            <h4>Technologies</h4>
+            <ul class="row tags">
+              <li>React</li>
+              <li>Flask</li>
+              <li>Python</li>
+              <li>Gemini API</li>
+            </ul>
           </article>
 
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-category">SaaS Project</span>
-              <h3 class="card-title">Eventra</h3>
-              <p class="card-text">
-                An event management and ticketing SaaS platform.
-              </p>
-            </div>
-
-            <div class="project-footer">
-              <a href="#contact" class="project-link placeholder-link" aria-label="Placeholder for Eventra GitHub repository link">
-                GitHub Link (Placeholder — Add URL)
-              </a>
-            </div>
+          <article class="card stack">
+            <span class="badge">SaaS Project</span>
+            <h3>Eventra</h3>
+            <p class="muted">An event management and ticketing SaaS platform.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="section section-alt">
+    <section id="experience" class="alt">
       <div class="container">
         <h2 class="section-title">Experience</h2>
-        <div class="experience-list">
-          <article class="card experience-card">
-            <div class="card-header">
+        <div class="stack">
+          <article class="card accent">
+            <div class="card-top">
               <div>
-                <h3 class="card-title">Backend Developer</h3>
-                <p class="card-subtitle">Dheerah Prahari</p>
+                <h3>Backend Developer</h3>
+                <p class="muted">Dheerah Prahari</p>
               </div>
               <span class="badge">June 2026 – July 2026</span>
             </div>
-            <ul class="feature-list">
+            <ul class="bullets">
               <li>Developed 20+ RESTful APIs using Node.js, Express.js and TypeScript.</li>
               <li>Designed and managed 15+ database models using Prisma ORM with PostgreSQL (Supabase).</li>
               <li>Implemented JWT-based authentication and role-based access control for four user roles.</li>
@@ -349,15 +271,15 @@
             </ul>
           </article>
 
-          <article class="card experience-card">
-            <div class="card-header">
+          <article class="card accent">
+            <div class="card-top">
               <div>
-                <h3 class="card-title">Agentic AI Intern</h3>
-                <p class="card-subtitle">VIJAS TECHNOLOGIES</p>
+                <h3>Agentic AI Intern</h3>
+                <p class="muted">VIJAS TECHNOLOGIES</p>
               </div>
               <span class="badge">May 2026 – June 2026</span>
             </div>
-            <ul class="feature-list">
+            <ul class="bullets">
               <li>Conducted end-to-end Exploratory Data Analysis (EDA) on real-world datasets.</li>
               <li>Cleaned and preprocessed 5,000+ records using Python, Pandas and NumPy.</li>
               <li>Handled missing values and duplicate entries.</li>
@@ -370,167 +292,104 @@
       </div>
     </section>
 
-    <!-- Achievements and Certifications Section -->
-    <section id="achievements" class="section">
+    <section id="achievements">
       <div class="container">
         <h2 class="section-title">Achievements &amp; Certifications</h2>
-
-        <div class="achievements-grid">
-          <article class="card">
-            <span class="project-category">Hackathon Achievement</span>
-            <h3 class="card-title">Best Technical Implementation Award — CodeSprint-2026</h3>
-            <p class="card-subtitle">Audishankara University, Gudur | National-Level Hackathon</p>
-            <p class="card-text">
+        <div class="grid-2">
+          <article class="card stack">
+            <span class="badge">Hackathon Achievement</span>
+            <h3>Best Technical Implementation Award — CodeSprint-2026</h3>
+            <p class="muted">Audishankara University, Gudur | National-Level Hackathon</p>
+            <p class="muted">
               Won among 205 teams by developing <strong>DemandIQ</strong>, an AI-driven
               demand forecasting platform.
             </p>
-            <p class="project-subheading">DemandIQ Features</p>
-            <ul class="feature-list">
+            <h4>DemandIQ Features</h4>
+            <ul class="bullets">
               <li>Demand Shock Radar</li>
               <li>What-If Simulator</li>
               <li>Money-at-Risk Analyzer</li>
             </ul>
           </article>
 
-          <div class="certifications-stack">
-            <article class="card">
-              <div class="card-header">
-                <span class="project-category">Certification</span>
+          <div class="stack">
+            <article class="card stack">
+              <div class="card-top">
+                <span class="badge">Certification</span>
                 <span class="badge">March 2026</span>
               </div>
-              <h3 class="card-title">Certificate of Merit — Advanced LLM Systems Bootcamp</h3>
-              <p class="card-text">
+              <h3>Certificate of Merit — Advanced LLM Systems Bootcamp</h3>
+              <p class="muted">
                 Geethanjali College of Engineering and Technology, in association with
                 IEEE GCET Student Branch and IEEE Computational Intelligence Society.
               </p>
             </article>
 
-            <article class="card">
-              <div class="card-header">
-                <span class="project-category">Certification</span>
+            <article class="card stack">
+              <div class="card-top">
+                <span class="badge">Certification</span>
                 <span class="badge">March 2026</span>
               </div>
-              <h3 class="card-title">Graphs Programming Camp Completion Certificate</h3>
-              <p class="card-text">AlgoUniversity</p>
+              <h3>Graphs Programming Camp Completion Certificate</h3>
+              <p class="muted">AlgoUniversity</p>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section section-alt">
+    <section id="contact" class="alt">
       <div class="container">
         <h2 class="section-title">Contact</h2>
-        <div class="contact-grid">
-          <div class="card contact-info">
-            <h3 class="card-title">Get in Touch</h3>
-            <p class="card-text">
+        <div class="grid-2">
+          <div class="card stack">
+            <h3>Get in Touch</h3>
+            <p class="muted">
               Feel free to reach out for software development opportunities,
               collaborations, or project discussions.
             </p>
-
-            <ul class="contact-details">
-              <li>
-                <strong>Email:</strong>
-                <a href="mailto:charanysai1307@gmail.com">charanysai1307@gmail.com</a>
-              </li>
-              <li>
-                <strong>Phone:</strong>
-                <a href="tel:+919963905752">9963905752</a>
-              </li>
+            <ul>
+              <li><strong>Email:</strong> <a href="mailto:charanysai1307@gmail.com">charanysai1307@gmail.com</a></li>
+              <li><strong>Phone:</strong> <a href="tel:+919963905752">9963905752</a></li>
             </ul>
-
-            <p class="project-subheading">Profiles</p>
-            <ul class="social-links">
-              <li>
-                <a href="https://github.com/charansaiyalla" target="_blank" rel="noopener noreferrer">
-                  GitHub
-                </a>
-              </li>
-              <li>
-                <a href="#linkedin-placeholder" class="placeholder-link">
-                  LinkedIn (Add URL)
-                </a>
-              </li>
-              <li>
-                <a href="#leetcode-placeholder" class="placeholder-link">
-                  LeetCode (Add URL)
-                </a>
-              </li>
-              <li>
-                <a href="#codeforces-placeholder" class="placeholder-link">
-                  Codeforces (Add URL)
-                </a>
-              </li>
-              <li>
-                <a href="#codechef-placeholder" class="placeholder-link">
-                  CodeChef (Add URL)
-                </a>
-              </li>
+            <h4>Profiles</h4>
+            <ul class="row tags">
+              <li><a href="https://github.com/charansaiyalla" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/charansaiyalla" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="https://leetcode.com/u/charansaiyalla/" target="_blank" rel="noopener noreferrer">LeetCode</a></li>
+              <li><a href="https://codeforces.com/profile/charansaiyalla" target="_blank" rel="noopener noreferrer">Codeforces</a></li>
+              <li><a href="https://www.codechef.com/users/charan_sai_y" target="_blank" rel="noopener noreferrer">CodeChef</a></li>
             </ul>
           </div>
 
-          <div class="card contact-form-card">
-            <h3 class="card-title">Send a Message</h3>
-            <p class="form-note">
+          <div class="card stack">
+            <h3>Send a Message</h3>
+            <p class="muted">
               This is a static website without a backend server. Submitting this form
               validates your input and opens your default email app with your message prefilled.
             </p>
-
-            <form id="contact-form" class="contact-form" novalidate>
-              <div class="form-group">
+            <form id="contact-form" novalidate>
+              <div class="field">
                 <label for="name">Name</label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  placeholder="Your full name"
-                  required
-                  minlength="2"
-                >
-                <span class="error-message" id="name-error" aria-live="polite"></span>
+                <input type="text" id="name" name="name" placeholder="Your full name" required minlength="2">
+                <span class="error-msg" id="name-error" aria-live="polite"></span>
               </div>
-
-              <div class="form-group">
+              <div class="field">
                 <label for="email">Email</label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="you@example.com"
-                  required
-                >
-                <span class="error-message" id="email-error" aria-live="polite"></span>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                <span class="error-msg" id="email-error" aria-live="polite"></span>
               </div>
-
-              <div class="form-group">
+              <div class="field">
                 <label for="subject">Subject</label>
-                <input
-                  type="text"
-                  id="subject"
-                  name="subject"
-                  placeholder="Subject of your message"
-                  required
-                  minlength="3"
-                >
-                <span class="error-message" id="subject-error" aria-live="polite"></span>
+                <input type="text" id="subject" name="subject" placeholder="Subject of your message" required minlength="3">
+                <span class="error-msg" id="subject-error" aria-live="polite"></span>
               </div>
-
-              <div class="form-group">
+              <div class="field">
                 <label for="message">Message</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="5"
-                  placeholder="Write your message here..."
-                  required
-                  minlength="10"
-                ></textarea>
-                <span class="error-message" id="message-error" aria-live="polite"></span>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required minlength="10"></textarea>
+                <span class="error-msg" id="message-error" aria-live="polite"></span>
               </div>
-
-              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+              <button type="submit" class="btn btn-full">Send Message</button>
               <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
             </form>
           </div>
@@ -539,25 +398,23 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-content">
+  <footer>
+    <div class="container footer-row">
       <div>
-        <p class="footer-name">Yalla Charan Sai</p>
-        <p class="footer-copy">&copy; 2026 Yalla Charan Sai. Built with HTML, CSS, and Vanilla JavaScript.</p>
+        <p><strong>Yalla Charan Sai</strong></p>
+        <small>&copy; 2026 Yalla Charan Sai. Built with HTML, CSS, and Vanilla JavaScript.</small>
       </div>
-
-      <nav class="footer-nav" aria-label="Footer navigation">
+      <nav class="row" aria-label="Footer navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
-
-      <div class="footer-socials">
+      <div class="row">
         <a href="mailto:charanysai1307@gmail.com">Email</a>
         <a href="https://github.com/charansaiyalla" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#linkedin-placeholder">LinkedIn (Add URL)</a>
+        <a href="https://www.linkedin.com/in/charansaiyalla" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
     </div>
   </footer>

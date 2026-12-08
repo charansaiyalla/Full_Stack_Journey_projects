@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="avatarTitle">
-  <title id="avatarTitle">Yalla Charan Sai monogram illustration</title>
-  <rect width="240" height="240" rx="24" fill="#eff6ff" />
-  <circle cx="120" cy="92" r="42" fill="#2563eb" opacity="0.15" />
-  <circle cx="120" cy="86" r="30" fill="#2563eb" />
-  <path d="M62 194c0-32 26-54 58-54s58 22 58 54" fill="#2563eb" />
-  <text x="120" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">YCS</text>
-</svg>
